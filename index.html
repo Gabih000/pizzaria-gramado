@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pizzaria Gramado</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="PizzariaGramado.css" />
+</head>
+
+<body>
+
+
+    <!-- MENU FLUTUANTE -->
+    <header class="floating-menu">
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#sobre">Sobre Nós</a></li>
+                <li><a href="#cardapio">Cardápio</a></li>
+                <li><a href="#contatos">Contatos e Redes</a></li>
+                <li><a href="#localizacao">Localização</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!--HERO -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <div class="hero-text">
+
+                <h1>Pizzaria Gramado</h1>
+
+                <p>
+                    Descubra sabores irresistíveis, ingredientes selecionados
+                    e uma experiência única em cada fatia.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="content-section">
+
+        <h2>Sobre Nós</h2>
+
+        <div class="about-container">
+
+            <div class="about-card">
+
+                <!-- TEXTO -->
+
+                <div class="about-text">
+
+                    <span class="about-mini-title">
+                        SOBRE NÓS
+                    </span>
+
+                    <h2>
+                        Pizzaria Gramado
+                    </h2>
+
+                    <p>
+                        Atuando há mais de 30 anos no mercado,
+                        a Pizzaria Gramado se tornou referência
+                        em sabor, qualidade e tradição.
+                    </p>
+
+                    <p>
+                        Unimos receitas artesanais, ingredientes
+                        selecionados e um ambiente pensado para
+                        proporcionar experiências únicas em cada detalhe.
+                    </p>
+
+                </div>
+
+                <!-- CARROSSEL -->
+
+                <div class="about-carousel">
+
+                    <div class="carousel-slides" id="carouselSlides">
+
+                        <img src="./IMG/img1.jpeg" alt="">
+                        <img src="./IMG/img2.jpeg" alt="">
+                        <img src="./IMG/img3.jpeg" alt="">
+                        <img src="./IMG/img4.jpeg" alt="">
+                        <img src="./IMG/img5.jpeg" alt="">
+                        <img src="./IMG/img7.jpeg" alt="">
+                        <img src="./IMG/img8.jpeg" alt="">
+
+                    </div>
+
+                    <!-- BOTÕES -->
+
+                    <button class="carousel-btn prev-btn" id="prevBtn">
+                        ❮
+                    </button>
+
+                    <button class="carousel-btn next-btn" id="nextBtn">
+                        ❯
+                    </button>
+
+                    <!-- DOTS -->
+
+                    <div class="carousel-dots" id="carouselDots"></div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CARDÁPIO -->
+    <section class="content-section" id="cardapio">
+
+        <h2>Cardápio</h2>
+
+        <div class="menu-container">
+
+
+            <!-- CARD -->
+
+            <div class="menu-card">
+
+                <div class="menu-text">
+
+                    <span class="menu-mini-title">
+                        SABORES ESPECIAIS
+                    </span>
+
+                    <h3>
+                        Explore o nosso cardápio completo
+                    </h3>
+
+                    <p>
+                        Descubra combinações irresistíveis,
+                        ingredientes selecionados e sabores
+                        preparados com carinho para transformar
+                        cada pedaço em uma experiência única.
+                        Do tradicional ao especial da casa,
+                        temos a pizza perfeita para o seu momento.
+                    </p>
+
+                    <a href="./PDF/cardapio.pdf" download class="menu-btn">
+
+                        Baixar Cardápio
+
+                    </a>
+
+                </div>
+
+                <!-- LADO DIREITO -->
+
+                <div class="menu-preview">
+
+                    <div class="glass-circle"></div>
+
+                    <img src="./IMG/decocardapio.png" alt="Pizza">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- CONTATOS -->
+    <section id="contatos" class="content-section">
+        <h2>Contatos e Redes</h2>
+
+        <img src="./IMG/tiktok3d.png" class="tiktok-floating" alt="TikTok">
+        <img src="./IMG/whats3d.png" class="whats-floating" alt="WhatsApp">
+
+        <div class="social-cards">
+
+            <!-- WHATSAPP -->
+            <div class="social-card whatsapp-card">
+
+                <span class="card-title">WhatsApp</span>
+
+                <p>
+                    Deseja fazer seu pedido de forma rápida?
+                    Entre em contato conosco pelo WhatsApp.
+                </p>
+
+                <a href="https://wa.me/5519990042771" class="access-btn">
+                    <img src="./IMG/whatsapp.png" alt="Whatsapp">
+                    Acessar
+                </a>
+
+            </div>
+
+            <!-- FACEBOOK -->
+            <div class="social-card facebook-card">
+
+                <span class="card-title">Facebook</span>
+
+                <p>
+                    Acompanhe novidades, promoções e conteúdos especiais
+                    em nossa página do Facebook.
+                </p>
+
+                <a href="https://www.facebook.com/share/18qA2anXCf/?mibextid=wwXIfr" class="access-btn">
+                    <img src="./IMG/facebook.png" alt="Facebook">
+                    Acessar
+                </a>
+
+            </div>
+
+            <!-- INSTAGRAM -->
+            <div class="social-card instagram-card">
+
+                <span class="card-title">Instagram</span>
+
+                <p>
+                    Deseja ver nossas pizzas e ainda mais novidades?
+                    Acesse o nosso Instagram e acompanhe tudo.
+                </p>
+
+                <a href="https://www.instagram.com/gramadopizzariaofc?igsh=MWNiZHd5ZjQzcTBxaw%3D%3D&utm_source=qr"
+                    class="access-btn">
+                    <img src="./IMG/Instagram.png" alt="Instagram">
+                    Acessar
+                </a>
+
+            </div>
+
+            <!-- TIKTOK -->
+            <div class="social-card tiktok-card">
+
+                <span class="card-title">TikTok</span>
+
+                <p>
+                    Veja vídeos, bastidores, humor, conteúdos exclusivos e muito mais
+                    no nosso TikTok.
+                </p>
+
+                <a href="https://www.tiktok.com/@pizzariagramadoofc?_r=1&_t=ZS-96RSJbfd81o" class="access-btn">
+                    <img src="./IMG/tiktok.png" alt="TikTok">
+                    Acessar
+                </a>
+
+            </div>
+
+
+
+        </div>
+    </section>
+
+
+
+
+    <section id="localizacao" class="content-section">
+
+        <h2>Localização</h2>
+
+        <div class="location-container">
+
+            <!-- CARD -->
+            <div class="location-card">
+
+                <span class="location-title">
+                    Nossa Localização
+                </span>
+
+                <p>
+                    Ficou curioso? venha nos conhecer e viver
+                    essa experiência incrível.
+                </p>
+
+                <a href="https://maps.app.goo.gl/AqDJxX3Bba8ztWbNA" target="_blank" class="location-btn">
+                    Localizar
+                </a>
+
+            </div>
+
+            <!-- MAPA -->
+            <div class="map-container">
+
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3673.8126557782884!2d-47.093584099999994!3d-22.9571257!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94c8c90b72b49b91%3A0x6bc12761987016dc!2sGramado!5e0!3m2!1spt-BR!2sbr!4v1779056732582!5m2!1spt-BR!2sbr"
+                    width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</body>
+
+<script src="PizzariaGramado.js"></script>
+
+</html>
